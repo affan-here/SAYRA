@@ -30,7 +30,7 @@ export default function Home() {
         <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
           100% Offline. <br/>
           <span className="text-transparent bg-clip-text bg-linear-to-r from-cyan-neon to-orange-neon">
-            Zero Latency Intelligence.
+            Offline Latency Intelligence.
           </span>
         </h1>
         
@@ -96,7 +96,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="w-full text-center py-8 border-t border-gray-900 text-gray-600 text-xs">
         <p>SAYRA Neural Link Architecture © 2026. End-to-end local processing.</p>
-        <br></br><p>Made by TY Computer Students of MMANTC</p>
+        <br></br><p>Made by TY Computer Students of <a href="https://mmantc.edu.in/" className="hover:text-[#FF6600] transition-colors duration-300">MMANTC</a></p>
       </footer>
     </main>
   );
